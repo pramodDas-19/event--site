@@ -30,8 +30,11 @@ export function HeroSection() {
         />
       </motion.div>
 
-      {/* Subtle Dark Editorial Overlay for Readability */}
-      <div className="absolute inset-0 bg-gradient-to-b from-[#292622]/60 via-[#292622]/45 to-[#292622]/75" />
+      {/* Light Editorial Overlay that preserves the photo's warm glow */}
+      <div className="absolute inset-0 bg-gradient-to-b from-[#292622]/35 via-[#292622]/20 to-[#292622]/55" />
+
+      {/* Subtle localized radial scrim behind text only, keeping outer photo radiant */}
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(25,20,16,0.48)_0%,rgba(25,20,16,0.18)_48%,transparent_80%)]" />
 
       {/* Hero Content */}
       <div className="relative z-10 mx-auto max-w-5xl px-6 pt-24 pb-20 text-center text-white sm:px-10">
@@ -39,7 +42,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="mb-6 text-[11px] font-medium tracking-[0.34em] uppercase text-[#E8DED0] sm:text-xs"
+          className="mb-6 text-[11px] font-semibold tracking-[0.34em] uppercase text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)] sm:text-xs"
         >
           WEDDINGS &bull; CELEBRATIONS &bull; EXPERIENCES
         </motion.p>
@@ -48,11 +51,11 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.35 }}
-          className="font-serif text-4xl font-normal leading-[1.12] tracking-tight text-white sm:text-6xl md:text-7xl"
+          className="font-serif text-4xl font-medium leading-[1.12] tracking-tight text-white drop-shadow-[0_3px_16px_rgba(0,0,0,0.7)] sm:text-6xl md:text-7xl"
         >
           Your Story.
           <br />
-          <span className="font-editorial italic font-normal text-[#F8F5EF]">
+          <span className="font-editorial italic font-medium text-white drop-shadow-[0_3px_16px_rgba(0,0,0,0.75)]">
             Our Artistry.
           </span>
         </motion.h1>
@@ -61,7 +64,7 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.5 }}
-          className="mx-auto mt-7 max-w-2xl text-sm leading-relaxed text-[#F8F5EF]/90 sm:text-base md:text-lg font-light"
+          className="mx-auto mt-7 max-w-2xl text-sm font-normal leading-relaxed text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)] sm:text-base md:text-lg"
         >
           We transform your dreams into extraordinary celebrations, crafting
           timeless experiences filled with beauty, emotion, and unforgettable
@@ -78,14 +81,14 @@ export function HeroSection() {
           <button
             type="button"
             onClick={() => scrollToSection("#services")}
-            className="w-full cursor-pointer border border-[#B69A72] bg-[#B69A72] px-8 py-4 text-xs font-medium tracking-[0.22em] uppercase text-white transition-all duration-300 hover:bg-[#a18660] sm:w-auto"
+            className="w-full cursor-pointer border border-[#B69A72] bg-[#B69A72] px-8 py-4 text-xs font-semibold tracking-[0.22em] uppercase text-white shadow-md transition-all duration-300 hover:bg-[#a18660] sm:w-auto"
           >
             EXPLORE OUR SERVICES
           </button>
           <button
             type="button"
             onClick={() => scrollToSection("#contact")}
-            className="w-full cursor-pointer border border-white/75 bg-transparent px-8 py-4 text-xs font-medium tracking-[0.22em] uppercase text-white transition-all duration-300 hover:border-white hover:bg-white hover:text-[#292622] sm:w-auto"
+            className="w-full cursor-pointer border border-white/85 bg-[#292622]/40 px-8 py-4 text-xs font-semibold tracking-[0.22em] uppercase text-white backdrop-blur-sm transition-all duration-300 hover:border-white hover:bg-white hover:text-[#292622] sm:w-auto"
           >
             PLAN YOUR EVENT
           </button>
