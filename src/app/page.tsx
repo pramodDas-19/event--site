@@ -1,3 +1,4 @@
+import { Preloader } from "@/components/Preloader";
 import { Navbar } from "@/components/Navbar";
 import { HeroSection } from "@/components/HeroSection";
 import { AboutSection } from "@/components/AboutSection";
@@ -13,6 +14,7 @@ import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 export default function Home() {
   return (
     <div className="relative min-h-screen bg-[#F8F5EF] text-[#292622]">
+      <Preloader />
       <Navbar />
       <main>
         <HeroSection />
